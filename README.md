@@ -41,6 +41,6 @@ npm run preview
   - OpenGraph, Twitter Cards, canonical tags, and multilingual `hreflang` alternates.
 - **GEO Geotargeting**:
   - Geotagging meta headers (`geo.region`, `geo.placename`, `geo.position`, `ICBM`).
-  - Dual local authority (Erode / Coimbatore, Tamil Nadu, India) and global timezone alignment (US, UK, EMEA, India, APAC).
+  - Dual local authority (Tamil Nadu / Coimbatore, Tamil Nadu, India) and global timezone alignment (US, UK, EMEA, India, APAC).
 
 # Thulynan-Website

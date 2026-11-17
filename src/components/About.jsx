@@ -14,7 +14,7 @@ export default function About() {
               operational busywork and build digital products that drive real business growth.
             </p>
             <p>
-              Operating as a nimble, remote-first engineering studio based in Erode, India, we collaborate directly
+              Operating as a nimble, remote-first engineering studio based in Tamil Nadu, India, we collaborate directly
               with ambitious founders and teams globally. We believe in direct founder-to-client partnership with zero
               agency bloat—delivering clean, production-ready code you fully own.
             </p>

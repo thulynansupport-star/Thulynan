@@ -1,4 +1,4 @@
-# Robots.txt for Thulynan (https://thulynan.com)
+# Robots.txt for Thulynan (https://thulynan.in)
 # Optimized for Web Crawlers, Search Engines, and AI Answer Engines
 
 User-agent: *
@@ -34,6 +34,4 @@ User-agent: Amazonbot
 Allow: /
 
 # Canonical Sitemap Reference
-Sitemap: https://thulynan.com/sitemap.xml
 Sitemap: https://thulynan.in/sitemap.xml
-

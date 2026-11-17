@@ -78,7 +78,7 @@ export default function Footer() {
             <h5>Direct Contact</h5>
             <ul className="footer-links">
               <li><a href="mailto:contact@thulynan.in">contact@thulynan.in</a></li>
-              <li><span style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>Erode, India</span></li>
+              <li><span style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>Tamil Nadu, India</span></li>
               <li><span style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>Remote-First · Global Reach</span></li>
             </ul>
           </div>

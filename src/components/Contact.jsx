@@ -120,7 +120,7 @@ export default function Contact() {
               Global Delivery &amp; Timezone Coverage
             </h5>
             <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', margin: 0 }}>
-              Headquartered in Erode, India. Working overlapping business hours with client teams across:
+              Headquartered in Tamil Nadu, India. Working overlapping business hours with client teams across:
             </p>
             <div className="timezone-pill-list">
               <span className="tz-tag">United States (EST/PST)</span>
