@@ -23,14 +23,12 @@ export default function Header() {
         <a className="brand-wrap" href="#home" aria-label="Thulynan Home" onClick={closeMobileMenu}>
           <img
             className="brand-logo"
-            src="/media/thulynan-logo.svg"
+            src="/media/thulynan-symbol.png"
             alt="Thulynan"
-            width="131"
-            height="48"
-            onError={(e) => {
-              e.currentTarget.src = '/media/thulynan-logo-transparent.png';
-            }}
+            width="38"
+            height="38"
           />
+          <span className="brand-text">Thulynan</span>
         </a>
 
         {/* Desktop Nav */}

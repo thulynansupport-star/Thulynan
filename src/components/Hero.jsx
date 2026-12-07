@@ -158,6 +158,7 @@ export default function Hero() {
                   width="688"
                   height="384"
                   loading={idx === 0 ? 'eager' : 'lazy'}
+                  fetchPriority={idx === 0 ? 'high' : undefined}
                 />
                 <div className="slide-gradient"></div>
                 <div className="slide-caption-bar">

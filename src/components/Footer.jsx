@@ -9,14 +9,12 @@ export default function Footer() {
             <a className="brand-wrap" href="#home" aria-label="Thulynan Home">
               <img
                 className="brand-logo"
-                src="/media/thulynan-logo.svg"
+                src="/media/thulynan-symbol.png"
                 alt="Thulynan"
-                width="142"
-                height="52"
-                onError={(e) => {
-                  e.currentTarget.src = '/media/thulynan-logo-transparent.png';
-                }}
+                width="42"
+                height="42"
               />
+              <span className="brand-text">Thulynan</span>
             </a>
             <p>
               Intelligent digital infrastructure engineered to scale modern businesses. No templates. In-house custom
