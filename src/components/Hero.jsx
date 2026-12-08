@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { trackEvent } from '../config/site';
 
 const slidesData = [
   {
@@ -80,7 +81,11 @@ export default function Hero() {
           </p>
 
           <div className="hero-cta-group">
-            <a className="btn btn-primary btn-pill" href="#contact">
+            <a
+              className="btn btn-primary btn-pill"
+              href="#contact"
+              onClick={() => trackEvent('cta_click', { location: 'hero', label: 'Schedule a Discovery Call' })}
+            >
               Schedule a Discovery Call
               <svg
                 width="16"
@@ -96,7 +101,11 @@ export default function Hero() {
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
             </a>
-            <a className="btn btn-secondary btn-pill" href="#services">
+            <a
+              className="btn btn-secondary btn-pill"
+              href="#services"
+              onClick={() => trackEvent('cta_click', { location: 'hero', label: 'Explore Our Solutions' })}
+            >
               Explore Our Solutions ↓
             </a>
           </div>

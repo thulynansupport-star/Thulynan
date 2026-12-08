@@ -42,5 +42,8 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 
+User-agent: CCBot
+Allow: /
+
 # Canonical Sitemap Reference
 Sitemap: https://thulynan.in/sitemap.xml

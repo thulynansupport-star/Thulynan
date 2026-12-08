@@ -1,4 +1,5 @@
 import React from 'react';
+import { SITE_CONFIG } from '../config/site';
 
 export default function Footer() {
   return (
@@ -75,8 +76,8 @@ export default function Footer() {
           <div className="footer-col">
             <p className="footer-col-title">Direct Contact</p>
             <ul className="footer-links">
-              <li><a href="mailto:contact@thulynan.in">contact@thulynan.in</a></li>
-              <li><span style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>Tamil Nadu, India</span></li>
+              <li><a href={`mailto:${SITE_CONFIG.contact.email}`}>{SITE_CONFIG.contact.email}</a></li>
+              <li><span style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>{SITE_CONFIG.localBusiness.address.locality}, {SITE_CONFIG.localBusiness.address.region}, {SITE_CONFIG.localBusiness.address.countryName}</span></li>
               <li><span style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>Remote-First · Global Reach</span></li>
             </ul>
           </div>

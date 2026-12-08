@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { SITE_CONFIG, trackEvent } from '../config/site';
 
 const serviceOptions = [
   'Web Platform',
@@ -13,16 +14,22 @@ export default function Contact() {
     name: '',
     email: '',
     message: '',
+    website: '', // honeypot
   });
   const [status, setStatus] = useState('idle'); // 'idle' | 'submitting' | 'success' | 'error'
   const [errorMessage, setErrorMessage] = useState('');
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (formData.website.trim().length > 0) {
+      // Honeypot triggered — silently accept without submitting
+      setStatus('success');
+      return;
+    }
     setStatus('submitting');
     setErrorMessage('');
 
-    const targetEmail = 'contact@thulynan.in';
+    const targetEmail = SITE_CONFIG.contact.email;
     const payload = {
       name: formData.name,
       email: formData.email,
@@ -44,14 +51,16 @@ export default function Contact() {
       });
 
       if (response.ok) {
+        trackEvent('contact_form_submit_success', { service: selectedService });
         setStatus('success');
-        setFormData({ name: '', email: '', message: '' });
+        setFormData({ name: '', email: '', message: '', website: '' });
         setSelectedService('Web Platform');
       } else {
         throw new Error('Form submission failed. Please try again.');
       }
     } catch (err) {
       console.error('Contact submission error:', err);
+      trackEvent('contact_form_submit_error', { service: selectedService });
       setStatus('error');
       setErrorMessage(
         'Could not send inquiry automatically. Click below to email us directly.'
@@ -64,7 +73,7 @@ export default function Contact() {
     const body = encodeURIComponent(
       `Name: ${formData.name || ''}\nEmail: ${formData.email || ''}\nService: ${selectedService}\n\nGoals / Requirements:\n${formData.message || ''}`
     );
-    return `mailto:contact@thulynan.in?subject=${subject}&body=${body}`;
+    return `mailto:${SITE_CONFIG.contact.email}?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -89,7 +98,7 @@ export default function Contact() {
             <div>
               <span style={{ fontSize: '0.8125rem', color: 'var(--text-subtle)' }}>Direct Email</span>
               <p style={{ fontWeight: 600, color: 'var(--text-main)', margin: 0 }}>
-                <a href="mailto:contact@thulynan.in">contact@thulynan.in</a>
+                <a href={`mailto:${SITE_CONFIG.contact.email}`}>{SITE_CONFIG.contact.email}</a>
               </p>
             </div>
           </div>
@@ -106,7 +115,7 @@ export default function Contact() {
             <div>
               <span style={{ fontSize: '0.8125rem', color: 'var(--text-subtle)' }}>Calendar Scheduling</span>
               <p style={{ fontWeight: 600, color: 'var(--text-main)', margin: 0 }}>
-                <a href="mailto:contact@thulynan.in?subject=Discovery%20Call%20Request">
+                <a href={`mailto:${SITE_CONFIG.contact.email}?subject=Discovery%20Call%20Request`}>
                   Request a 20-min Discovery Call &rarr;
                 </a>
               </p>
@@ -120,7 +129,7 @@ export default function Contact() {
               Global Delivery &amp; Timezone Coverage
             </h3>
             <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', margin: 0 }}>
-              Headquartered in Tamil Nadu, India. Working overlapping business hours with client teams across:
+              Headquartered in {SITE_CONFIG.localBusiness.address.locality}, {SITE_CONFIG.localBusiness.address.region}, {SITE_CONFIG.localBusiness.address.countryName}. Working overlapping business hours with client teams across:
             </p>
             <div className="timezone-pill-list">
               <span className="tz-tag">United States (EST/PST)</span>
@@ -162,18 +171,30 @@ export default function Contact() {
             {/* Project Type Selection */}
             <div className="form-group">
               <label className="form-label">What can we help you build?</label>
-              <div className="service-interest-pills" id="interestPills">
+              <div className="service-interest-pills" id="interestPills" role="group" aria-label="Project type">
                 {serviceOptions.map((opt) => (
-                  <span
+                  <button
                     key={opt}
+                    type="button"
+                    aria-pressed={selectedService === opt}
                     className={`interest-pill ${selectedService === opt ? 'selected' : ''}`}
                     data-value={opt}
                     onClick={() => setSelectedService(opt)}
                   >
                     {opt}
-                  </span>
+                  </button>
                 ))}
               </div>
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                value={formData.website}
+                onChange={(e) => setFormData({ ...formData, website: e.target.value })}
+                style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
+              />
               <input type="hidden" name="projectType" id="projectTypeInput" value={selectedService} />
             </div>
 
@@ -184,6 +205,7 @@ export default function Contact() {
                 id="clientName"
                 name="name"
                 type="text"
+                autoComplete="name"
                 placeholder="e.g. Alex Morgan"
                 required
                 disabled={status === 'submitting'}
@@ -199,6 +221,7 @@ export default function Contact() {
                 id="clientEmail"
                 name="email"
                 type="email"
+                autoComplete="email"
                 placeholder="alex@company.com"
                 required
                 disabled={status === 'submitting'}
@@ -236,13 +259,13 @@ export default function Contact() {
             </button>
 
             {status === 'success' && (
-              <div className="form-status success" id="formStatus" style={{ display: 'block', marginTop: '14px', color: '#15803d', fontWeight: 600 }}>
-                ✓ Thank you! Your message has been sent to contact@thulynan.in. We will review and reply within 1 business day.
+              <div className="form-status success" id="formStatus" role="status" aria-live="polite" style={{ display: 'block', marginTop: '14px', color: '#15803d', fontWeight: 600 }}>
+                ✓ Thank you! Your message has been sent to {SITE_CONFIG.contact.email}. We will review and reply within 1 business day.
               </div>
             )}
 
             {status === 'error' && (
-              <div className="form-status error" style={{ display: 'block', marginTop: '14px', color: '#b91c1c', fontSize: '0.875rem' }}>
+              <div className="form-status error" role="alert" aria-live="polite" style={{ display: 'block', marginTop: '14px', color: '#b91c1c', fontSize: '0.875rem' }}>
                 ⚠️ {errorMessage}{' '}
                 <a
                   href={getDirectMailto()}
