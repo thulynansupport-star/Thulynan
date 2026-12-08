@@ -2,12 +2,23 @@
 > Production AI Agents, Workflow Automation, and High-Performance Web Platforms.
 
 ## About Thulynan
-Thulynan is an AI-first software engineering studio founded in 2026. The studio specializes in engineering custom production-grade AI agents, end-to-end business workflow automations, and modern web applications. Operating remote-first with headquarters in Tamil Nadu & Coimbatore, Tamil Nadu, India, Thulynan delivers software solutions with global timezone coverage across North America (EST/PST), Europe (GMT/BST), the Middle East (GST), and Asia-Pacific (IST/SGT).
+Thulynan is an AI-first software engineering studio founded in 2026. The studio specializes in engineering custom production-grade AI agents, end-to-end business workflow automations, and modern web applications. Operating remote-first from Coimbatore, Tamil Nadu, India, Thulynan delivers software solutions with global timezone coverage across North America (EST/PST), Europe (GMT/BST), the Middle East (GST), and Asia-Pacific (IST/SGT).
 
 - Official Website: https://thulynan.in
 - Primary Inquiries: contact@thulynan.in
-- Headquarters: Tamil Nadu, Tamil Nadu, India
+- Headquarters: Coimbatore, Tamil Nadu, India
 - Founders: Archanaa S (Co-Founder), Srimathi E (Co-Founder)
+- LinkedIn: https://www.linkedin.com/company/thulynan/
+- Instagram: https://www.instagram.com/thulynan/
+
+## Key Pages & Sections
+- Home: https://thulynan.in/
+- Services: https://thulynan.in/#services
+- Delivery Process: https://thulynan.in/#process
+- Capabilities & ROI: https://thulynan.in/#impact
+- About & Founders: https://thulynan.in/#about
+- FAQ: https://thulynan.in/#faq
+- Contact: https://thulynan.in/#contact
 
 ## Core Capabilities & Services
 

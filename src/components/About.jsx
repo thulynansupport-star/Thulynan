@@ -55,7 +55,7 @@ export default function About() {
                 loading="lazy"
               />
               <div className="founder-name-block founder-info">
-                <h4>Archanaa S</h4>
+                <h3>Archanaa S</h3>
                 <span className="founder-role">Co-Founder</span>
               </div>
             </div>
@@ -82,7 +82,7 @@ export default function About() {
                 loading="lazy"
               />
               <div className="founder-name-block founder-info">
-                <h4>Srimathi E</h4>
+                <h3>Srimathi E</h3>
                 <span className="founder-role">Co-Founder</span>
               </div>
             </div>

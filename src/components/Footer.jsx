@@ -53,7 +53,7 @@ export default function Footer() {
           </div>
 
           <div className="footer-col">
-            <h5>Services</h5>
+            <p className="footer-col-title">Services</p>
             <ul className="footer-links">
               <li><a href="#services">Website Development</a></li>
               <li><a href="#services">AI Products &amp; Agents</a></li>
@@ -63,7 +63,7 @@ export default function Footer() {
           </div>
 
           <div className="footer-col">
-            <h5>Company</h5>
+            <p className="footer-col-title">Company</p>
             <ul className="footer-links">
               <li><a href="#about">About Our Studio</a></li>
               <li><a href="#process">Delivery Methodology</a></li>
@@ -73,7 +73,7 @@ export default function Footer() {
           </div>
 
           <div className="footer-col">
-            <h5>Direct Contact</h5>
+            <p className="footer-col-title">Direct Contact</p>
             <ul className="footer-links">
               <li><a href="mailto:contact@thulynan.in">contact@thulynan.in</a></li>
               <li><span style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>Tamil Nadu, India</span></li>

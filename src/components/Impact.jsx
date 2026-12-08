@@ -18,7 +18,7 @@ export default function Impact() {
           <div className="impact-card">
             <div className="impact-metric">24/7</div>
             <div className="impact-highlight">Intelligent Support</div>
-            <h4>AI-Powered Support Systems</h4>
+            <h3>AI-Powered Support Systems</h3>
             <p>
               Deploy intelligent AI assistants that understand your business knowledge, respond to customer
               queries, and assist your team around the clock.
@@ -32,7 +32,7 @@ export default function Impact() {
           <div className="impact-card">
             <div className="impact-metric">Less</div>
             <div className="impact-highlight">Manual Work</div>
-            <h4>Automated Business Workflows</h4>
+            <h3>Automated Business Workflows</h3>
             <p>
               Connect your business tools, automate repetitive processes, and streamline everyday operations
               with intelligent workflows.
@@ -46,7 +46,7 @@ export default function Impact() {
           <div className="impact-card">
             <div className="impact-metric">Fast</div>
             <div className="impact-highlight">Web Performance</div>
-            <h4>Modern Web &amp; SaaS Platforms</h4>
+            <h3>Modern Web &amp; SaaS Platforms</h3>
             <p>
               Build responsive websites, custom applications, and scalable SaaS platforms designed for speed,
               usability, and growth.

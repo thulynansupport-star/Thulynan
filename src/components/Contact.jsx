@@ -115,10 +115,10 @@ export default function Contact() {
 
           {/* Timezone Alignment Badge */}
           <div className="timezone-card">
-            <h5>
+            <h3>
               <span style={{ display: 'inline-block', width: '8px', height: '8px', borderRadius: '50%', background: '#10b981' }}></span>
               Global Delivery &amp; Timezone Coverage
-            </h5>
+            </h3>
             <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', margin: 0 }}>
               Headquartered in Tamil Nadu, India. Working overlapping business hours with client teams across:
             </p>

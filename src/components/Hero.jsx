@@ -104,19 +104,19 @@ export default function Hero() {
           {/* Startup Strengths / Core Pillars */}
           <div className="hero-stats">
             <div className="stat-item">
-              <h4>AI-Native</h4>
+              <div className="stat-title">AI-Native</div>
               <p>Built with latest frontier LLMs &amp; tools</p>
             </div>
             <div className="stat-item">
-              <h4>Swift</h4>
+              <div className="stat-title">Swift</div>
               <p>Delivery tailored to client needs</p>
             </div>
             <div className="stat-item">
-              <h4>100%</h4>
+              <div className="stat-title">100%</div>
               <p>In-house custom code ownership</p>
             </div>
             <div className="stat-item">
-              <h4>Direct</h4>
+              <div className="stat-title">Direct</div>
               <p>Work 1-on-1 with founders</p>
             </div>
           </div>

@@ -5,7 +5,16 @@ User-agent: *
 Allow: /
 Disallow: /api/private/
 
-# Allow standard AI and Answer Engine Crawlers
+# Allow standard search & AI answer engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 

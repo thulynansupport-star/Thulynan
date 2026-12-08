@@ -87,7 +87,7 @@ export default function Process() {
                 </div>
                 <span className="step-badge">{p.phase}</span>
               </div>
-              <h4>{p.title}</h4>
+              <h3>{p.title}</h3>
               <p>{p.desc}</p>
             </div>
           ))}

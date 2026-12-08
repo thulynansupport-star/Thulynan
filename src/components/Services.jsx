@@ -42,7 +42,7 @@ export default function Services() {
               accessibility, and seamless user experiences.
             </p>
             <div className="service-deliverables">
-              <h5>Key Deliverables</h5>
+              <h4>Key Deliverables</h4>
               <ul className="deliverable-list">
                 <li>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -101,7 +101,7 @@ export default function Services() {
               automate tasks, access knowledge, and work smarter.
             </p>
             <div className="service-deliverables">
-              <h5>Key Deliverables</h5>
+              <h4>Key Deliverables</h4>
               <ul className="deliverable-list">
                 <li>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -160,7 +160,7 @@ export default function Services() {
               manual effort and improve operational efficiency.
             </p>
             <div className="service-deliverables">
-              <h5>Key Deliverables</h5>
+              <h4>Key Deliverables</h4>
               <ul className="deliverable-list">
                 <li>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
