@@ -1,18 +1,36 @@
 import React, { useState, useRef, useEffect } from 'react';
+import { SITE_CONFIG } from '../config/site';
 
 const botReplies = {
   pricing:
     'We offer transparent milestone-based pricing for deliverables or dedicated monthly retainers for ongoing builds. Would you like our founders to provide a customized quote?',
+  quoteYes: `Great! Please share your project goals in our Contact form below (or email ${SITE_CONFIG.contact.email}), and our founders will send a tailored quote within 1 business day.`,
+  acknowledge:
+    "You're welcome! Feel free to ask if you have any other questions about our AI agents, automations, or web platforms.",
+  decline:
+    'No problem at all! Take your time exploring, and let me know if you have questions about timelines, tech stack, or automation.',
+  greeting:
+    "Hi there! 👋 I can help with questions about Thulynan's AI agents, workflow automations, web platforms, or sprint pricing. What are you looking to build?",
+  contact: `You can reach our founders directly via the Contact form below or at ${SITE_CONFIG.contact.email} — we reply within 1 business day.`,
   ai:
-    'We build private RAG knowledge base agents, custom customer support bots, and autonomous operational pipelines using Claude, GPT-4o, and custom API integrations with strict zero-data retention privacy.',
+    'We build private RAG knowledge base agents, custom customer support bots, and autonomous operational pipelines using frontier LLMs and custom API integrations with strict zero-data retention privacy.',
+  automation:
+    'We connect your CRM, email, billing, and internal tools with custom APIs and webhooks to eliminate repetitive manual work.',
+  web:
+    'We engineer high-performance websites, client portals, and custom SaaS platforms tailored for speed, SEO, and conversion.',
   speed:
     'We deliver as swiftly as your project requirements and business urgency demand, providing working software demos across each milestone.',
-  default:
-    'Thanks for your question! We specialize in custom AI agents, business process automations, and modern web applications. Drop your work email in our contact form below, and our founders will reply within 1 business day!',
+  default: `Thanks for reaching out! Share a bit about what you're looking to build (AI agent, automation, or web platform), or drop your work email in the Contact form below for a reply within 1 business day.`,
 };
+
+const AFFIRMATIVE_RE = /^(yes|yeah|yep|yup|sure|ok|okay|please|go ahead|sounds good|definitely|of course|y)[!. ]*$/i;
+const THANKS_RE = /\b(thank|thanks|thx|got it|cool|awesome|great|nice)\b/i;
+const NEGATIVE_RE = /^(no|nope|nah|not now|later|no thanks)[!. ]*$/i;
+const GREETING_RE = /^(hi|hello|hey|hii|good morning|good afternoon|good evening)[!. ]*$/i;
 
 export default function AiWidget() {
   const [isOpen, setIsOpen] = useState(false);
+  const [lastTopic, setLastTopic] = useState('init');
   const [messages, setMessages] = useState([
     {
       sender: 'bot',
@@ -43,14 +61,49 @@ export default function AiWidget() {
     setMessages((prev) => [...prev, { sender: 'user', text: query }]);
     setInputVal('');
 
-    // Determine bot reply with slight delay
+    // Determine context-aware bot reply with slight delay
     setTimeout(() => {
       const lower = query.toLowerCase();
       let replyText = botReplies.default;
-      if (lower.includes('price') || lower.includes('cost') || lower.includes('pricing')) {
+      let nextTopic = 'default';
+
+      if (lastTopic === 'pricing' && AFFIRMATIVE_RE.test(lower)) {
+        replyText = botReplies.quoteYes;
+        nextTopic = 'quote_accepted';
+        const contactEl = document.getElementById('contact');
+        if (contactEl) {
+          contactEl.scrollIntoView({ behavior: 'smooth' });
+        }
+      } else if (lastTopic === 'pricing' && NEGATIVE_RE.test(lower)) {
+        replyText = botReplies.decline;
+        nextTopic = 'declined';
+      } else if (
+        (lastTopic === 'quote_accepted' || lastTopic === 'contact' || lastTopic === 'default') &&
+        (AFFIRMATIVE_RE.test(lower) || THANKS_RE.test(lower))
+      ) {
+        replyText = botReplies.acknowledge;
+        nextTopic = 'acknowledged';
+      } else if (THANKS_RE.test(lower)) {
+        replyText = botReplies.acknowledge;
+        nextTopic = 'acknowledged';
+      } else if (GREETING_RE.test(lower)) {
+        replyText = botReplies.greeting;
+        nextTopic = 'greeting';
+      } else if (lower.includes('price') || lower.includes('cost') || lower.includes('pricing') || lower.includes('quote')) {
         replyText = botReplies.pricing;
-      } else if (lower.includes('ai') || lower.includes('agent') || lower.includes('bot')) {
+        nextTopic = 'pricing';
+      } else if (lower.includes('contact') || lower.includes('email') || lower.includes('call') || lower.includes('meet')) {
+        replyText = botReplies.contact;
+        nextTopic = 'contact';
+      } else if (lower.includes('ai') || lower.includes('agent') || lower.includes('bot') || lower.includes('rag')) {
         replyText = botReplies.ai;
+        nextTopic = 'ai';
+      } else if (lower.includes('automat') || lower.includes('workflow') || lower.includes('integrat')) {
+        replyText = botReplies.automation;
+        nextTopic = 'automation';
+      } else if (lower.includes('web') || lower.includes('site') || lower.includes('saas') || lower.includes('platform')) {
+        replyText = botReplies.web;
+        nextTopic = 'web';
       } else if (
         lower.includes('fast') ||
         lower.includes('speed') ||
@@ -59,8 +112,10 @@ export default function AiWidget() {
         lower.includes('mvp')
       ) {
         replyText = botReplies.speed;
+        nextTopic = 'speed';
       }
 
+      setLastTopic(nextTopic);
       setMessages((prev) => [...prev, { sender: 'bot', text: replyText }]);
     }, 400);
   };
