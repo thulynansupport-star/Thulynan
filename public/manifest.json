@@ -8,8 +8,13 @@
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "/media/thulynan-symbol.png",
-      "sizes": "616x616",
+      "src": "/media/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/media/favicon-512x512.png",
+      "sizes": "512x512",
       "type": "image/png"
     }
   ]
