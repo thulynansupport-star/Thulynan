@@ -75,7 +75,7 @@ export default function About() {
             <div className="founder-card-header">
               <img
                 className="founder-avatar"
-                src="/media/Srimathi.png"
+                src="/media/Professional%20Portrait%20-%20Srimathi%20E.png"
                 alt="Srimathi E — Co-Founder of Thulynan"
                 width="76"
                 height="76"
