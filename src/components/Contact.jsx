@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { SITE_CONFIG, trackEvent } from '../config/site';
 
 const serviceOptions = [
@@ -18,6 +18,14 @@ export default function Contact() {
   });
   const [status, setStatus] = useState('idle'); // 'idle' | 'submitting' | 'success' | 'error'
   const [errorMessage, setErrorMessage] = useState('');
+
+  useEffect(() => {
+    if (status !== 'success') return;
+    const timer = setTimeout(() => {
+      setStatus('idle');
+    }, 5000);
+    return () => clearTimeout(timer);
+  }, [status]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
