@@ -150,21 +150,21 @@ export default function Contact() {
             {/* Global Route Vector Map Card */}
             <div className="map-delivery-card" aria-label="Thulynan Global Delivery Locations">
               <div className="map-grid-bg" aria-hidden="true"></div>
-              <svg className="map-svg-routes" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M 68 38 Q 48 10, 20 22" fill="none" stroke="rgba(249, 115, 22, 0.45)" strokeWidth="0.8"
-                  strokeDasharray="1.5 1.5" />
-                <path d="M 68 38 Q 50 14, 38 18" fill="none" stroke="rgba(249, 115, 22, 0.45)" strokeWidth="0.8"
-                  strokeDasharray="1.5 1.5" />
-                <path d="M 68 38 Q 60 26, 54 30" fill="none" stroke="rgba(249, 115, 22, 0.45)" strokeWidth="0.8"
-                  strokeDasharray="1.5 1.5" />
-                <path d="M 68 38 Q 78 42, 84 46" fill="none" stroke="rgba(249, 115, 22, 0.45)" strokeWidth="0.8"
-                  strokeDasharray="1.5 1.5" />
+              <svg className="map-svg-routes" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M 68 38 Q 44 8, 18 22" fill="none" stroke="rgba(249, 115, 22, 0.55)" strokeWidth="1.5"
+                  strokeDasharray="4 4" vectorEffect="non-scaling-stroke" />
+                <path d="M 68 38 Q 52 10, 37 18" fill="none" stroke="rgba(249, 115, 22, 0.55)" strokeWidth="1.5"
+                  strokeDasharray="4 4" vectorEffect="non-scaling-stroke" />
+                <path d="M 68 38 Q 61 24, 53 30" fill="none" stroke="rgba(249, 115, 22, 0.55)" strokeWidth="1.5"
+                  strokeDasharray="4 4" vectorEffect="non-scaling-stroke" />
+                <path d="M 68 38 Q 76 42, 81 52" fill="none" stroke="rgba(249, 115, 22, 0.55)" strokeWidth="1.5"
+                  strokeDasharray="4 4" vectorEffect="non-scaling-stroke" />
               </svg>
-              <span className="map-ping-node" style={{ top: '22%', left: '20%' }}><span className="ping-dot"></span> New York</span>
-              <span className="map-ping-node" style={{ top: '18%', left: '38%' }}><span className="ping-dot"></span> London</span>
-              <span className="map-ping-node" style={{ top: '30%', left: '54%' }}><span className="ping-dot"></span> Dubai</span>
+              <span className="map-ping-node" style={{ top: '22%', left: '18%' }}><span className="ping-dot"></span> New York</span>
+              <span className="map-ping-node" style={{ top: '18%', left: '37%' }}><span className="ping-dot"></span> London</span>
+              <span className="map-ping-node" style={{ top: '30%', left: '53%' }}><span className="ping-dot"></span> Dubai</span>
               <span className="map-ping-node" style={{ top: '38%', left: '68%', fontWeight: 700 }}><span className="ping-dot hub"></span> India (HQ)</span>
-              <span className="map-ping-node" style={{ top: '46%', left: '84%' }}><span className="ping-dot"></span> Singapore</span>
+              <span className="map-ping-node" style={{ top: '52%', left: '81%' }}><span className="ping-dot"></span> Singapore</span>
               <div className="map-badge-footer">
                 <span className="showcase-live-dot"></span>
                 <span>Active Delivery Coverage (US, UK, EMEA &amp; APAC)</span>
