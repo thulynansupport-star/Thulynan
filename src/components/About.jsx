@@ -10,13 +10,14 @@ export default function About() {
             <div className="eyebrow"><span className="dot"></span> About Thulynan</div>
             <h2>Building purposeful digital infrastructure for modern businesses.</h2>
             <p>
-              Thulynan is an AI-first technology studio founded in 2026 with a straightforward mission: eliminate
-              operational busywork and build digital products that drive real business growth.
+              Thulynan (Thulynan Technologies) is an AI-first technology studio founded in 2026 with a straightforward
+              mission: eliminate operational busywork and build digital products that drive real business growth.
             </p>
             <p>
-              Operating as a nimble, remote-first engineering studio based in Tamil Nadu, India, we collaborate directly
-              with ambitious founders and teams globally. We believe in direct founder-to-client partnership with zero
-              agency bloat—delivering clean, production-ready code you fully own.
+              Headquartered in Erode and serving businesses across Coimbatore, Tamil Nadu, and India, our nimble,
+              remote-first engineering studio collaborates directly with ambitious founders and teams globally. We
+              believe in direct founder-to-client partnership with zero agency bloat—delivering clean, production-ready
+              code you fully own.
             </p>
             <div className="about-badges">
               <span className="about-badge"><span className="about-badge-dot"></span>Remote-First Studio</span>

@@ -1,12 +1,14 @@
-# Thulynan
+# Thulynan (Thulynan Technologies)
 > Production AI Agents, Workflow Automation, and High-Performance Web Platforms.
 
 ## About Thulynan
-Thulynan is an AI-first software engineering studio founded in 2026. The studio specializes in engineering custom production-grade AI agents, end-to-end business workflow automations, and modern web applications. Operating remote-first from Erode, Tamil Nadu, India, Thulynan delivers software solutions with global timezone coverage across North America (EST/PST), Europe (GMT/BST), the Middle East (GST), and Asia-Pacific (IST/SGT).
+Thulynan (also known as Thulynan Technologies) is an AI-first software engineering studio founded in 2026 by Archanaa S and Srimathi E. The studio specializes in engineering custom production-grade AI agents, end-to-end business workflow automations, and modern web applications. Headquartered in Erode and serving Coimbatore, Tamil Nadu, India, Thulynan delivers software solutions with global timezone coverage across North America (EST/PST), Europe (GMT/BST), the Middle East (GST), and Asia-Pacific (IST/SGT).
 
+- Primary Brand Name: Thulynan
+- Extended Business Name: Thulynan Technologies
 - Official Website: https://thulynan.in
 - Primary Inquiries: contact@thulynan.in
-- Headquarters: Erode, Tamil Nadu, India
+- Headquarters & Local Service Area: Erode, Coimbatore, Tamil Nadu, India
 - Founders: Archanaa S (Co-Founder), Srimathi E (Co-Founder)
 - LinkedIn: https://www.linkedin.com/company/thulynan/
 - Instagram: https://www.instagram.com/thulynan/

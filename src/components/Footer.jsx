@@ -18,8 +18,8 @@ export default function Footer() {
               <span className="brand-text">Thulynan</span>
             </a>
             <p>
-              Intelligent digital infrastructure engineered to scale modern businesses. No templates. In-house custom
-              code.
+              Thulynan Technologies — intelligent digital infrastructure engineered to scale modern businesses. No
+              templates. In-house custom code.
             </p>
             <div className="social-links-group">
               <a
@@ -77,14 +77,14 @@ export default function Footer() {
             <p className="footer-col-title">Direct Contact</p>
             <ul className="footer-links">
               <li><a href={`mailto:${SITE_CONFIG.contact.email}`}>{SITE_CONFIG.contact.email}</a></li>
-              <li><span style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>{SITE_CONFIG.localBusiness.address.locality}, {SITE_CONFIG.localBusiness.address.region}, {SITE_CONFIG.localBusiness.address.countryName}</span></li>
+              <li><span style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>Erode &amp; Coimbatore, {SITE_CONFIG.localBusiness.address.region}, {SITE_CONFIG.localBusiness.address.countryName}</span></li>
               <li><span style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>Remote-First · Global Reach</span></li>
             </ul>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <p>© 2026 Thulynan. All rights reserved.</p>
+          <p>© 2026 Thulynan (Thulynan Technologies). All rights reserved.</p>
           <p>Engineered with intent. Driven by execution.</p>
         </div>
       </div>

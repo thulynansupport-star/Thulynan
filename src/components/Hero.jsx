@@ -76,8 +76,8 @@ export default function Hero() {
             Intelligent technology that <span className="accent-span">scales</span> your business.
           </h1>
           <p className="hero-lead">
-            We build production AI agents, automated workflows, and high-performance web platforms. Built to save
-            hundreds of operational hours and drive real business revenue.
+            Thulynan (Thulynan Technologies) builds production AI agents, automated workflows, and high-performance
+            web platforms—built to save hundreds of operational hours and drive real business revenue.
           </p>
 
           <div className="hero-cta-group">

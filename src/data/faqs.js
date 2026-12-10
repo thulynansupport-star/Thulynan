@@ -5,6 +5,16 @@
  */
 export const faqs = [
   {
+    question: 'What is Thulynan (Thulynan Technologies)?',
+    answer:
+      'Thulynan (also known as Thulynan Technologies) is an AI-first software engineering studio founded in 2026 by Archanaa S and Srimathi E. Based in Erode, Tamil Nadu, India, Thulynan builds production AI agents, private RAG AI solutions, custom websites and SaaS platforms, and business workflow automations for clients in India and worldwide.',
+  },
+  {
+    question: 'Where is Thulynan located, and do you serve Erode, Coimbatore, and global clients?',
+    answer:
+      'Thulynan is headquartered in Erode, Tamil Nadu, India, and actively serves businesses across Erode, Coimbatore, and Tamil Nadu, as well as remote-first clients across India, the United States, the United Kingdom, the United Arab Emirates, and Singapore.',
+  },
+  {
     question: 'How fast can you build and deploy our project?',
     answer:
       'Timelines depend on your project scope, complexity, and requirements. Smaller websites, prototypes, and automations may take days to weeks, while larger platforms require structured development milestones. We keep you involved through regular updates, working demos, and progress reviews.',

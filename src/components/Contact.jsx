@@ -137,7 +137,7 @@ export default function Contact() {
               Global Delivery &amp; Timezone Coverage
             </h3>
             <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', margin: 0 }}>
-              Headquartered in {SITE_CONFIG.localBusiness.address.locality}, {SITE_CONFIG.localBusiness.address.region}, {SITE_CONFIG.localBusiness.address.countryName}. Working overlapping business hours with client teams across:
+              Headquartered in {SITE_CONFIG.localBusiness.address.locality}, serving Coimbatore, {SITE_CONFIG.localBusiness.address.region}, and {SITE_CONFIG.localBusiness.address.countryName}. Working overlapping business hours with client teams across:
             </p>
             <div className="timezone-pill-list">
               <span className="tz-tag">United States (EST/PST)</span>

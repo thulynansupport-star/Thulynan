@@ -6,10 +6,12 @@
 export const SITE_CONFIG = {
   brand: {
     name: 'Thulynan',
+    extendedName: 'Thulynan Technologies',
     legalName: 'Thulynan',
+    alternateNames: ['Thulynan Technologies', 'Thulynan AI'],
     tagline: 'Intelligent Technology That Scales Your Business',
     description:
-      'Thulynan builds production AI agents, custom web platforms, and business process automation to save operational hours and scale your business.',
+      'Thulynan (Thulynan Technologies) builds production AI agents, custom web platforms, and business workflow automation from Erode & Coimbatore, Tamil Nadu, India.',
     url: 'https://thulynan.in',
     logo: '/media/thulynan-symbol.png',
     defaultOgImage: '/media/og-thulynan.png',
@@ -51,6 +53,9 @@ export const SITE_CONFIG = {
     themeColor: '#ffffff',
     keywords: [
       'Thulynan',
+      'Thulynan Technologies',
+      'Thulynan AI',
+      'Thulynan Technologies India',
       'Website Development',
       'AI Products & Services',
       'Business Process Automation',
@@ -63,6 +68,7 @@ export const SITE_CONFIG = {
       'RAG knowledge systems',
       'enterprise chatbots',
       'Erode',
+      'Coimbatore',
       'Tamil Nadu',
       'India software studio',
       'offshore engineering partner',
@@ -109,10 +115,13 @@ export const SITE_CONFIG = {
     },
     openingHours: 'REPLACE_ME',
     areaServed: [
+      'Erode',
+      'Coimbatore',
+      'Tamil Nadu',
+      'India',
       'United States',
       'United Kingdom',
       'United Arab Emirates',
-      'India',
       'Singapore',
     ],
     priceRange: 'REPLACE_ME',
