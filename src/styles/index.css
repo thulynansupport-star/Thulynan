@@ -1538,9 +1538,9 @@
        ============================================================ */
     .contact-grid {
       display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      gap: 60px;
-      align-items: flex-start;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 48px;
+      align-items: stretch;
     }
 
     .contact-info h2 {
@@ -1615,6 +1615,26 @@
       border-radius: var(--radius-lg);
       padding: 40px;
       box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .contact-form-card form {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .contact-form-card .form-group:has(.form-textarea) {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-form-card .form-textarea {
+      flex: 1;
+      min-height: 140px;
     }
 
     .form-group {
