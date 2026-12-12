@@ -70,6 +70,7 @@ export default function Footer() {
               <li><a href="#process">Delivery Methodology</a></li>
               <li><a href="#impact">Capabilities &amp; ROI</a></li>
               <li><a href="#faq">Client FAQ</a></li>
+              <li><a href="/privacy-policy">Privacy Policy</a></li>
             </ul>
           </div>
 
