@@ -10,7 +10,7 @@ export default function About() {
             <div className="eyebrow"><span className="dot"></span> About Thulynan</div>
             <h2>Building purposeful digital infrastructure for modern businesses.</h2>
             <p>
-              Thulynan (Thulynan Technologies) is an AI-first technology studio founded in 2026 with a straightforward
+              Thulynan is an AI-first technology studio founded in 2026 with a straightforward
               mission: eliminate operational busywork and build digital products that drive real business growth.
             </p>
             <p>

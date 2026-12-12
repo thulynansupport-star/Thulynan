@@ -11,7 +11,7 @@ export const SITE_CONFIG = {
     alternateNames: ['Thulynan Technologies', 'Thulynan AI'],
     tagline: 'Intelligent Technology That Scales Your Business',
     description:
-      'Thulynan (Thulynan Technologies) builds production AI agents, custom web platforms, and business workflow automation from Erode & Coimbatore, Tamil Nadu, India.',
+      'Thulynan builds production AI agents, custom web platforms, and business workflow automation from Erode & Coimbatore, Tamil Nadu, India.',
     url: 'https://thulynan.in',
     logo: '/media/thulynan-symbol.png',
     defaultOgImage: '/media/og-thulynan.png',
