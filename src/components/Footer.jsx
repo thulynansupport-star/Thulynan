@@ -85,7 +85,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>© 2026 Thulynan (Thulynan Technologies). All rights reserved.</p>
+          <p>© 2026 Thulynan . All rights reserved.</p>
           <p>Engineered with intent. Driven by execution.</p>
         </div>
       </div>

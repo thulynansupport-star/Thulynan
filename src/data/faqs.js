@@ -5,7 +5,7 @@
  */
 export const faqs = [
   {
-    question: 'What is Thulynan (Thulynan Technologies)?',
+    question: 'What is Thulynan ?',
     answer:
       'Thulynan (also known as Thulynan Technologies) is an AI-first software engineering studio founded in 2026 by Archanaa S and Srimathi E. Based in Erode, Tamil Nadu, India, Thulynan builds production AI agents, private RAG AI solutions, custom websites and SaaS platforms, and business workflow automations for clients in India and worldwide.',
   },
